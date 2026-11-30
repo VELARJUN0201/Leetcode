@@ -197,6 +197,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0200-number-of-islands](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
+| [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -228,6 +229,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
+| [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +238,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -246,6 +249,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -254,4 +258,12 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
