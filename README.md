@@ -83,6 +83,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [1480-running-sum-of-1d-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
+| [1672-richest-customer-wealth](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1672-richest-customer-wealth/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -310,6 +311,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0200-number-of-islands](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1672-richest-customer-wealth](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1672-richest-customer-wealth/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
