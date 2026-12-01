@@ -193,6 +193,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 ## Heap (Priority Queue)
@@ -224,6 +225,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0021-merge-two-sorted-lists/) | Easy |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0141-linked-list-cycle](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
@@ -234,6 +236,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
@@ -255,6 +258,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
@@ -385,4 +389,8 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 <!---LeetCode Topics End-->
