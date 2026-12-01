@@ -73,6 +73,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VELARJUN0201/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1470-shuffle-the-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+| [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
@@ -189,6 +190,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -288,6 +290,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -358,8 +361,10 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 <!---LeetCode Topics End-->
