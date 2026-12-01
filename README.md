@@ -17,6 +17,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0509-fibonacci-number](https://github.com/VELARJUN0201/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1512-number-of-good-pairs/) | Easy |
 | [2235-add-two-integers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2469-convert-the-temperature/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2485-find-the-pivot-integer/) | Easy |
@@ -82,6 +83,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [1470-shuffle-the-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1512-number-of-good-pairs/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1672-richest-customer-wealth/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
@@ -104,6 +106,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0645-set-mismatch](https://github.com/VELARJUN0201/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VELARJUN0201/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1512-number-of-good-pairs/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -185,6 +188,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VELARJUN0201/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1512-number-of-good-pairs/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
