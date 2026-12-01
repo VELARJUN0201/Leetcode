@@ -188,6 +188,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0215-kth-largest-element-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
+| [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
@@ -229,6 +230,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0322-coin-change](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
+| [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Binary Tree
@@ -263,6 +265,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
+| [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -283,6 +286,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
+| [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -350,4 +354,12 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
