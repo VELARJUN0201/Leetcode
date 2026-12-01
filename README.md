@@ -18,6 +18,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
 | [2235-add-two-integers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2235-add-two-integers/) | Easy |
+| [2469-convert-the-temperature](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2469-convert-the-temperature/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2485-find-the-pivot-integer/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
