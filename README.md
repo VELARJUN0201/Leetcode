@@ -87,6 +87,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1672-richest-customer-wealth/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
+| [1920-build-array-from-permutation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
@@ -151,6 +152,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Greedy
