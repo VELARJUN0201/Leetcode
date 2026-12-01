@@ -80,6 +80,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [1091-shortest-path-in-binary-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VELARJUN0201/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1470-shuffle-the-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1470-shuffle-the-array/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
@@ -346,6 +347,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
+| [1480-running-sum-of-1d-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1480-running-sum-of-1d-array/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2485-find-the-pivot-integer/) | Easy |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
