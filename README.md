@@ -69,6 +69,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [1470-shuffle-the-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +84,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0496-next-greater-element-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0645-set-mismatch](https://github.com/VELARJUN0201/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VELARJUN0201/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +124,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,6 +180,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0215-kth-largest-element-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -199,6 +203,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0206-reverse-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0876-middle-of-the-linked-list/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -308,4 +313,12 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 <!---LeetCode Topics End-->
