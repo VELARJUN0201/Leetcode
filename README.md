@@ -108,6 +108,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0041-first-missing-positive](https://github.com/VELARJUN0201/Leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
 | [0141-linked-list-cycle](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 | [0217-contains-duplicate](https://github.com/VELARJUN0201/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
@@ -256,6 +257,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0021-merge-two-sorted-lists](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0021-merge-two-sorted-lists/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0141-linked-list-cycle](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
+| [0146-lru-cache](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 | [0206-reverse-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0876-middle-of-the-linked-list/) | Easy |
@@ -298,6 +300,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0232-implement-queue-using-stacks/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
@@ -391,6 +394,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
