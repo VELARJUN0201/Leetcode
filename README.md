@@ -14,6 +14,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0066-plus-one](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0070-climbing-stairs/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/VELARJUN0201/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
@@ -64,6 +65,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/VELARJUN0201/Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0136-single-number](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0136-single-number/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0198-house-robber](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
@@ -205,6 +207,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
+| [0150-evaluate-reverse-polish-notation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
