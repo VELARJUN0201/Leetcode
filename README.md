@@ -12,6 +12,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0013-roman-to-integer](https://github.com/VELARJUN0201/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0060-permutation-sequence](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0060-permutation-sequence/) | Hard |
 | [0066-plus-one](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0070-climbing-stairs/) | Easy |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/VELARJUN0201/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
@@ -234,6 +235,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0069-sqrtx](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
@@ -412,4 +414,8 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
