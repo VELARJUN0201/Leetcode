@@ -59,6 +59,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0041-first-missing-positive](https://github.com/VELARJUN0201/Leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
+| [0054-spiral-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0075-sort-colors/) | Medium |
 | [0120-triangle](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0120-triangle/) | Medium |
@@ -161,6 +162,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0054-spiral-matrix/) | Medium |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
@@ -329,6 +331,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0054-spiral-matrix/) | Medium |
 | [0200-number-of-islands](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
