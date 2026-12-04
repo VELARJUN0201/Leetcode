@@ -12,6 +12,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0013-roman-to-integer](https://github.com/VELARJUN0201/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0060-permutation-sequence](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0060-permutation-sequence/) | Hard |
 | [0066-plus-one](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -163,6 +164,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VELARJUN0201/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0067-add-binary/) | Medium |
 | [0139-word-break](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0140-word-break-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
@@ -196,6 +198,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0054-spiral-matrix/) | Medium |
+| [0067-add-binary](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0067-add-binary/) | Medium |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0682-baseball-game/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1920-build-array-from-permutation/) | Easy |
@@ -236,6 +239,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0067-add-binary/) | Medium |
 | [0136-single-number](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0136-single-number/) | Easy |
 | [0645-set-mismatch](https://github.com/VELARJUN0201/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 ## Counting Sort
