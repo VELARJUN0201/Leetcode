@@ -166,6 +166,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0140-word-break-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0140-word-break-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
+| [0420-strong-password-checker](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0420-strong-password-checker/) | Hard |
 | [0551-student-attendance-record-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0551-student-attendance-record-i/) | Easy |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -205,6 +206,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/VELARJUN0201/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0420-strong-password-checker](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0420-strong-password-checker/) | Hard |
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -267,6 +269,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0407-trapping-rain-water-ii/) | Hard |
+| [0420-strong-password-checker](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0420-strong-password-checker/) | Hard |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
