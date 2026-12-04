@@ -155,6 +155,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2288-apply-discount-to-prices](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2288-apply-discount-to-prices/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
