@@ -115,6 +115,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0217-contains-duplicate](https://github.com/VELARJUN0201/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
+| [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0496-next-greater-element-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0645-set-mismatch](https://github.com/VELARJUN0201/Leetcode/tree/main/0645-set-mismatch/) | Easy |
@@ -238,6 +239,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
+| [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
@@ -269,6 +271,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0146-lru-cache](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 | [0206-reverse-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
+| [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0876-middle-of-the-linked-list/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Tree
@@ -311,6 +314,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0232-implement-queue-using-stacks/) | Easy |
+| [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
