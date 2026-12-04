@@ -130,6 +130,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0645-set-mismatch](https://github.com/VELARJUN0201/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
@@ -167,6 +168,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [0420-strong-password-checker](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0420-strong-password-checker/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0551-student-attendance-record-i/) | Easy |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -220,6 +222,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0414-third-maximum-number](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0414-third-maximum-number/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0645-set-mismatch](https://github.com/VELARJUN0201/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VELARJUN0201/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -239,6 +242,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VELARJUN0201/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1512-number-of-good-pairs/) | Easy |
 ## Stack
@@ -270,6 +274,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0407-trapping-rain-water-ii/) | Hard |
 | [0420-strong-password-checker](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0420-strong-password-checker/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
@@ -278,6 +283,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
