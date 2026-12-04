@@ -87,6 +87,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0217-contains-duplicate](https://github.com/VELARJUN0201/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0322-coin-change](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0407-trapping-rain-water-ii/) | Hard |
 | [0414-third-maximum-number](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0414-third-maximum-number/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0416-partition-equal-subset-sum/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
@@ -265,6 +266,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0215-kth-largest-element-in-an-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0355-design-twitter/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0407-trapping-rain-water-ii/) | Hard |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1514-path-with-maximum-probability/) | Medium |
@@ -317,6 +319,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0407-trapping-rain-water-ii/) | Hard |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
@@ -376,6 +379,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0054-spiral-matrix/) | Medium |
 | [0200-number-of-islands](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0407-trapping-rain-water-ii/) | Hard |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1672-richest-customer-wealth/) | Easy |
