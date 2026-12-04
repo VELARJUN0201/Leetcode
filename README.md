@@ -86,6 +86,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0496-next-greater-element-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0506-relative-ranks/) | Easy |
 | [0645-set-mismatch](https://github.com/VELARJUN0201/Leetcode/tree/main/0645-set-mismatch/) | Easy |
+| [0724-find-pivot-index](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -390,6 +391,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
+| [0724-find-pivot-index](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1480-running-sum-of-1d-array/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2485-find-the-pivot-integer/) | Easy |
 ## 0-1 Knapsack
