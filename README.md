@@ -153,6 +153,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0058-length-of-last-word](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0058-length-of-last-word/) | Easy |
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
+| [0551-student-attendance-record-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0551-student-attendance-record-i/) | Easy |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
