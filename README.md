@@ -146,6 +146,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0020-valid-parentheses](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VELARJUN0201/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
+| [0058-length-of-last-word](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0058-length-of-last-word/) | Easy |
 | [0242-valid-anagram](https://github.com/VELARJUN0201/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0412-fizz-buzz](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
