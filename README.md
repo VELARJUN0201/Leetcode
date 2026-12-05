@@ -325,6 +325,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0102-binary-tree-level-order-traversal](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0110-balanced-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0110-balanced-binary-tree/) | Easy |
 | [0129-sum-root-to-leaf-numbers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
@@ -349,6 +350,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0102-binary-tree-level-order-traversal](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0110-balanced-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0110-balanced-binary-tree/) | Easy |
 | [0129-sum-root-to-leaf-numbers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
@@ -378,6 +380,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0110-balanced-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0110-balanced-binary-tree/) | Easy |
 | [0129-sum-root-to-leaf-numbers](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0200-number-of-islands](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
