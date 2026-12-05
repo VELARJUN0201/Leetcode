@@ -331,6 +331,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0572-subtree-of-another-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -342,6 +343,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0407-trapping-rain-water-ii/) | Hard |
+| [0617-merge-two-binary-trees](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
@@ -357,6 +359,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0572-subtree-of-another-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -390,6 +393,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0226-invert-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0572-subtree-of-another-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
 | [0733-flood-fill](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0785-is-graph-bipartite/) | Medium |
