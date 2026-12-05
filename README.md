@@ -177,6 +177,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2288-apply-discount-to-prices/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -206,6 +207,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -260,6 +262,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0234-palindrome-linked-list](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0682-baseball-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
