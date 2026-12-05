@@ -332,6 +332,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -360,6 +361,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0543-diameter-of-binary-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0617-merge-two-binary-trees/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -506,6 +508,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
