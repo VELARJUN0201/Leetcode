@@ -38,6 +38,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0322-coin-change](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0416-partition-equal-subset-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/VELARJUN0201/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,6 +175,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0551-student-attendance-record-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0551-student-attendance-record-i/) | Easy |
 | [1447-simplified-fractions](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/1447-simplified-fractions/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2288-apply-discount-to-prices/) | Medium |
@@ -216,6 +218,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/VELARJUN0201/Leetcode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0420-strong-password-checker](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Hard/0420-strong-password-checker/) | Hard |
 | [0781-rabbits-in-forest](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0781-rabbits-in-forest/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
