@@ -114,6 +114,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [1929-concatenation-of-array](https://github.com/VELARJUN0201/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2256-minimum-average-difference](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -459,6 +460,7 @@ i am stating to learn DSA and i intend to solve problems based on the topics i l
 | [0209-minimum-size-subarray-sum](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [0724-find-pivot-index](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/1480-running-sum-of-1d-array/) | Easy |
+| [2256-minimum-average-difference](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/VELARJUN0201/Leetcode/tree/main/LeetCode/Easy/2485-find-the-pivot-integer/) | Easy |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
